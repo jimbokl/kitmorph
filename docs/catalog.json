@@ -1,0 +1,1358 @@
+{
+  "snapshot": "2026-12-23",
+  "devices": [
+    {
+      "model": "ESP32-S3-Touch-AMOLED-2.16",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "2.16″ AMOLED · 480×480",
+      "features": "Square touch panel, two microphones and 8 MB PSRAM. Check the battery option.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.16",
+      "url": "https://www.waveshare.com/esp32-s3-touch-amoled-2.16.htm",
+      "preview": "square",
+      "bsp": "https://github.com/waveshareteam/waveshare_boards/tree/main/boards/esp32_s3_touch_amoled_2_16",
+      "id": "esp32-s3-touch-amoled-2-16"
+    },
+    {
+      "model": "ESP32-S3-Zero",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "No display",
+      "features": "Compact USB-C board with Wi-Fi and BLE. Check whether headers are fitted.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-Zero",
+      "url": "https://www.waveshare.com/esp32-s3-zero.htm",
+      "preview": "zero",
+      "id": "esp32-s3-zero"
+    },
+    {
+      "model": "ESP32-S3-ePaper-1.54",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "1.54″ e-Paper · 200×200",
+      "features": "RTC and microphone. Check V2, Touch and enclosure suffixes before building.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-ePaper-1.54",
+      "url": "https://www.waveshare.com/esp32-s3-epaper-1.54.htm",
+      "id": "esp32-s3-epaper-1-54"
+    },
+    {
+      "model": "ESP32-S3-Touch-AMOLED-1.75C",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "1.75″ AMOLED · 466×466",
+      "features": "Round touch screen, two microphones and an aluminum case. No rotary input.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.75C",
+      "url": "https://www.waveshare.com/esp32-s3-touch-amoled-1.75c.htm",
+      "preview": "circle",
+      "bsp": "https://github.com/waveshareteam/waveshare_boards/tree/main/boards/esp32_s3_touch_amoled_1_75c",
+      "id": "esp32-s3-touch-amoled-1-75c"
+    },
+    {
+      "model": "ESP32-P4-Knob-Touch-AMOLED-1.75X",
+      "brand": "Waveshare",
+      "chip": "ESP32-P4",
+      "display": "1.75″ AMOLED · 466×466",
+      "features": "Rotary control, haptics and touch. Check the exact enclosure and battery variant.",
+      "docs": "https://docs.waveshare.com/ESP32-P4-Knob-Touch-AMOLED-1.75X",
+      "url": "https://www.waveshare.com/esp32-p4-knob-touch-amoled-1.75.htm",
+      "preview": "knob",
+      "id": "esp32-p4-knob-touch-amoled-1-75x"
+    },
+    {
+      "model": "ESP32-S3-Touch-LCD-4",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "4″ LCD · 480×480",
+      "features": "Capacitive touch with 8 MB PSRAM. The LCD-4 variant has different controls.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-4",
+      "url": "https://www.waveshare.com/esp32-s3-touch-lcd-4.htm",
+      "preview": "lcd",
+      "id": "esp32-s3-touch-lcd-4"
+    },
+    {
+      "model": "ESP32-S3-Touch-AMOLED-1.8",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "1.8″ AMOLED · 368×448",
+      "features": "Rectangular touch screen with motion sensing. Check for the S3 chip on the board.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.8",
+      "url": "https://www.waveshare.com/esp32-s3-touch-amoled-1.8.htm",
+      "bsp": "https://github.com/waveshareteam/waveshare_boards/tree/main/boards/esp32_s3_touch_amoled_1_8",
+      "id": "esp32-s3-touch-amoled-1-8"
+    },
+    {
+      "model": "ESP32-S3-AUDIO-Board",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "RGB ring",
+      "features": "Dual microphones and speaker for voice interaction.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-AUDIO-Board",
+      "url": "https://www.waveshare.com/esp32-s3-audio-board.htm",
+      "id": "esp32-s3-audio-board"
+    },
+    {
+      "model": "ESP32-S3-Touch-LCD-3.49",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "3.49″ IPS · 172×640",
+      "features": "Long touch panel and two microphones. Check the board revision and case.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-3.49",
+      "url": "https://www.waveshare.com/esp32-s3-touch-lcd-3.49.htm",
+      "id": "esp32-s3-touch-lcd-3-49"
+    },
+    {
+      "model": "ESP32-P4-WIFI6-Touch-LCD-7B",
+      "brand": "Waveshare",
+      "chip": "ESP32-P4",
+      "display": "7″ IPS · 1024×600",
+      "features": "Touch panel with MIPI camera interface and 32 MB PSRAM. Check speaker bundle.",
+      "docs": "https://docs.waveshare.com/ESP32-P4-WIFI6-Touch-LCD-7B",
+      "url": "https://www.waveshare.com/esp32-p4-wifi6-touch-lcd-7b.htm",
+      "bsp": "https://github.com/waveshareteam/waveshare_boards/tree/main/boards/esp32_p4_wifi6_touch_lcd_7b",
+      "id": "esp32-p4-wifi6-touch-lcd-7b"
+    },
+    {
+      "model": "ESP32-C6-Touch-AMOLED-2.16",
+      "brand": "Waveshare",
+      "chip": "ESP32-C6",
+      "display": "2.16″ AMOLED · 480×480",
+      "features": "2.4 GHz Wi-Fi 6 and IEEE 802.15.4. Use a C6 build for this panel.",
+      "docs": "https://docs.waveshare.com/ESP32-C6-Touch-AMOLED-2.16",
+      "url": "https://www.waveshare.com/esp32-c6-touch-amoled-2.16.htm",
+      "id": "esp32-c6-touch-amoled-2-16"
+    },
+    {
+      "model": "ESP32-S3-LR1121-ePaper-2.13",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "2.13″ e-Paper · 250×122",
+      "features": "LR1121 radio, RTC and battery gauge. Radio projects need a compatible peer.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-LR1121-ePaper-2.13",
+      "url": "https://www.waveshare.com/esp32-s3-lr1121-epaper-2.13.htm",
+      "bsp": "https://github.com/waveshareteam/waveshare_boards/tree/main/boards/esp32_s3_lr1121_epaper_2_13",
+      "id": "esp32-s3-lr1121-epaper-2-13"
+    },
+    {
+      "model": "ESP32-S3-RGB-Matrix",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "HUB75 LED matrix",
+      "features": "Matrix controller with two microphones. Check the included panel and power supply.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-RGB-Matrix",
+      "url": "https://www.waveshare.com/esp32-s3-rgb-matrix-px.htm",
+      "id": "esp32-s3-rgb-matrix"
+    },
+    {
+      "model": "ESP32-S3-Touch-RLCD-4.2B",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "4.2″ reflective LCD · 400×300",
+      "features": "Touch and monochrome display. Needs ambient light and continuous power.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-Touch-RLCD-4.2B",
+      "url": "https://www.waveshare.com/esp32-s3-rlcd-4.2b.htm",
+      "id": "esp32-s3-touch-rlcd-4-2b"
+    },
+    {
+      "model": "ESP32-S3-ePaper-1.69-ER2",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "1.69″ E Ink · 400×400",
+      "features": "Six colors and dual microphones. Allow time for a full refresh.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-ePaper-1.69-ER2",
+      "url": "https://www.waveshare.com/esp32-s3-epaper-1.69-er2.htm",
+      "id": "esp32-s3-epaper-1-69-er2"
+    },
+    {
+      "model": "ESP32-C5-Touch-LCD-1.54",
+      "brand": "Waveshare",
+      "chip": "ESP32-C5",
+      "display": "1.54″ LCD · 240×240",
+      "features": "Touch, microphone, speaker and dual-band Wi-Fi 6.",
+      "docs": "https://docs.waveshare.net/ESP32-C5-Touch-LCD-1.54/",
+      "url": "https://www.waveshare.com/esp32-c5-touch-lcd-1.54.htm",
+      "id": "esp32-c5-touch-lcd-1-54"
+    },
+    {
+      "model": "ESP32-C5-Touch-AMOLED-1.8",
+      "brand": "Waveshare",
+      "chip": "ESP32-C5",
+      "display": "1.8″ AMOLED · 368×448",
+      "features": "8 MB PSRAM and dual-band Wi-Fi. Confirm battery option.",
+      "docs": "https://www.waveshare.com/esp32-c5-touch-amoled-1.8.htm",
+      "url": "https://www.waveshare.com/esp32-c5-touch-amoled-1.8.htm",
+      "id": "esp32-c5-touch-amoled-1-8"
+    },
+    {
+      "model": "ESP32-C5-LCD-2.73",
+      "brand": "Waveshare",
+      "chip": "ESP32-C5",
+      "display": "2.73″ LCD · 320×320",
+      "features": "RTC, motion sensor and dual-band Wi-Fi. Touch support depends on version.",
+      "docs": "https://docs.waveshare.com/ESP32-C5-LCD-2.73",
+      "url": "https://www.waveshare.com/esp32-c5-lcd-2.73.htm",
+      "id": "esp32-c5-lcd-2-73"
+    },
+    {
+      "model": "ESP32-P4-WIFI6-Touch-LCD-4B",
+      "brand": "Waveshare",
+      "chip": "ESP32-P4",
+      "display": "4″ IPS · 720×720",
+      "features": "MIPI camera interface and 32 MB PSRAM. Verify the panel variant.",
+      "docs": "https://docs.waveshare.com/ESP32-P4-WIFI6-Touch-LCD-4B",
+      "url": "https://www.waveshare.com/esp32-p4-wifi6-touch-lcd-4b.htm",
+      "bsp": "https://github.com/waveshareteam/waveshare_boards/tree/main/boards/esp32_p4_wifi6_touch_lcd_4b",
+      "id": "esp32-p4-wifi6-touch-lcd-4b"
+    },
+    {
+      "model": "ESP32-S31-Touch-LCD-4.3C",
+      "brand": "Waveshare",
+      "chip": "ESP32-S31",
+      "display": "4.3″ LCD · 800×480",
+      "features": "GT911 touch, two microphones and 16 MB PSRAM.",
+      "docs": "https://docs.waveshare.com/ESP32-S31-Touch-LCD-4.3C",
+      "url": "https://www.waveshare.com/esp32-s31-touch-lcd-4.3c.htm",
+      "bsp": "https://github.com/waveshareteam/waveshare_boards/tree/main/boards/esp32_s31_touch_lcd_4_3c",
+      "id": "esp32-s31-touch-lcd-4-3c"
+    },
+    {
+      "model": "ESP32-S3-A7670E-4G",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "No display",
+      "features": "LTE Cat 1 modem and GNSS. Check carrier bands and SIM support.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-A7670E-4G",
+      "url": "https://www.waveshare.com/esp32-s3-a7670e-4g.htm",
+      "id": "esp32-s3-a7670e-4g"
+    },
+    {
+      "model": "ESP32-S3-POE-ETH-8DI-8DO",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "No display",
+      "features": "Eight digital inputs and outputs, PoE, RS485 and CAN.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-POE-ETH-8DI-8DO",
+      "url": "https://www.waveshare.com/esp32-s3-poe-eth-8di-8do.htm",
+      "id": "esp32-s3-poe-eth-8di-8do"
+    },
+    {
+      "model": "ESP32-S3-RS485-RS232",
+      "brand": "Waveshare",
+      "chip": "ESP32-S3",
+      "display": "No display",
+      "features": "Isolated serial interfaces, Wi-Fi and Bluetooth.",
+      "docs": "https://docs.waveshare.com/ESP32-S3-RS485-RS232",
+      "url": "https://www.waveshare.com/esp32-s3-rs485-rs232.htm",
+      "id": "esp32-s3-rs485-rs232"
+    },
+    {
+      "model": "ESP32-C6-Zero",
+      "brand": "Waveshare",
+      "chip": "ESP32-C6",
+      "display": "No display",
+      "features": "Wi-Fi 6 on 2.4 GHz with Zigbee and Thread support.",
+      "docs": "https://docs.waveshare.com/ESP32-C6-Zero",
+      "url": "https://www.waveshare.com/esp32-c6-zero.htm",
+      "id": "esp32-c6-zero"
+    },
+    {
+      "model": "ESP32-C5-Zero",
+      "brand": "Waveshare",
+      "chip": "ESP32-C5",
+      "display": "No display",
+      "features": "Dual-band Wi-Fi 6, BLE and IEEE 802.15.4.",
+      "docs": "https://docs.waveshare.com/ESP32-C5-Zero",
+      "url": "https://www.waveshare.com/esp32-c5-zero.htm",
+      "id": "esp32-c5-zero"
+    },
+    {
+      "model": "ESP32-H2-Zero",
+      "brand": "Waveshare",
+      "chip": "ESP32-H2",
+      "display": "No display",
+      "features": "BLE and IEEE 802.15.4. Wi-Fi requires a separate device.",
+      "docs": "https://docs.waveshare.com/ESP32-H2-Zero",
+      "url": "https://www.waveshare.com/esp32-h2-zero.htm",
+      "id": "esp32-h2-zero"
+    },
+    {
+      "model": "ESP32-S31-Zero",
+      "brand": "Waveshare",
+      "chip": "ESP32-S31",
+      "display": "No display",
+      "features": "RISC-V development board. Check memory size and SDK support for the exact SKU.",
+      "docs": "https://docs.waveshare.com/ESP32-S31-Zero",
+      "url": "https://www.waveshare.com/esp32-s31-zero.htm",
+      "id": "esp32-s31-zero"
+    },
+    {
+      "model": "ESP32-P4-NANO-WIFI6-DB",
+      "brand": "Waveshare",
+      "chip": "ESP32-P4",
+      "display": "External display",
+      "features": "MIPI-DSI, CSI, Ethernet and a C5 radio for dual-band Wi-Fi.",
+      "docs": "https://docs.waveshare.com/ESP32-P4-NANO-WIFI6-DB",
+      "url": "https://www.waveshare.com/esp32-p4-nano-wifi6-db.htm",
+      "bsp": "https://github.com/waveshareteam/waveshare_boards/tree/main/boards/esp32_p4_nano_wifi6_db",
+      "id": "esp32-p4-nano-wifi6-db"
+    },
+    {
+      "model": "RP2350-Zero",
+      "brand": "Waveshare",
+      "chip": "RP2350",
+      "display": "No display",
+      "features": "Small RP2350 controller with programmable I/O and USB-C.",
+      "docs": "https://www.waveshare.com/rp2350-zero.htm",
+      "url": "https://www.waveshare.com/rp2350-zero.htm",
+      "id": "rp2350-zero"
+    },
+    {
+      "model": "UGV Rover",
+      "brand": "Waveshare",
+      "chip": "ESP32 + Raspberry Pi",
+      "display": "External display",
+      "features": "Robot chassis with a separate Raspberry Pi host and ESP32 controller. Check the kit contents.",
+      "docs": "https://www.waveshare.com/ugv-rover.htm",
+      "url": "https://www.waveshare.com/ugv-rover.htm",
+      "id": "ugv-rover"
+    },
+    {
+      "model": "M5Stack Cardputer",
+      "brand": "M5Stack",
+      "chip": "ESP32-S3",
+      "display": "1.14-inch TFT, 240 × 135",
+      "features": "The discontinued K132 has a 56-key keyboard, infrared emitter, microphone, speaker and microSD slot.",
+      "docs": "https://docs.m5stack.com/en/core/Cardputer",
+      "url": "https://shop.m5stack.com/products/m5stack-cardputer-kit-w-m5stamps3",
+      "id": "m5stack-cardputer"
+    },
+    {
+      "model": "M5Stack CoreS3",
+      "brand": "M5Stack",
+      "chip": "ESP32-S3",
+      "display": "2-inch IPS capacitive touchscreen, 320 × 240",
+      "features": "Dual microphones, a speaker, a camera and an ambient light and proximity sensor.",
+      "docs": "https://docs.m5stack.com/en/core/CoreS3",
+      "url": "https://shop.m5stack.com/products/m5stack-cores3-esp32s3-iotdevelopment-kit",
+      "id": "m5stack-cores3"
+    },
+    {
+      "model": "M5Stack AtomS3",
+      "brand": "M5Stack",
+      "chip": "ESP32-S3",
+      "display": "0.85-inch IPS LCD, 128 × 128",
+      "features": "The discontinued C123 has a button beneath the screen, a six-axis motion sensor and an I2C port.",
+      "docs": "https://docs.m5stack.com/en/core/AtomS3",
+      "url": "https://shop.m5stack.com/products/atoms3-dev-kit-w-0-85-inch-screen",
+      "id": "m5stack-atoms3"
+    },
+    {
+      "model": "M5Stack ATOM Echo",
+      "brand": "M5Stack",
+      "chip": "ESP32-PICO-D4",
+      "display": "No display",
+      "features": "Now sold as ATOM Voice (C008-C), with a microphone, 0.8 W speaker, RGB LED and button.",
+      "docs": "https://docs.m5stack.com/en/atom/Atom_Voice",
+      "url": "https://shop.m5stack.com/products/atom-echo-smart-speaker-dev-kit",
+      "id": "m5stack-atom-echo"
+    },
+    {
+      "model": "LILYGO T-Display-S3",
+      "brand": "LILYGO",
+      "chip": "ESP32-S3",
+      "display": "1.9-inch ST7789 LCD, 170 × 320",
+      "features": "Two programmable buttons, a parallel display interface and native USB on the standard non-touch board.",
+      "docs": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3/",
+      "url": "https://lilygo.cc/products/t-display-s3",
+      "id": "lilygo-t-display-s3"
+    },
+    {
+      "model": "GUITION ESP32-2432S028R",
+      "brand": "GUITION",
+      "chip": "ESP32",
+      "display": "2.8-inch ILI9341 resistive touchscreen, 320 × 240",
+      "features": "This Cheap Yellow Display (CYD) has a microSD slot, RGB LED, light sensor and speaker driver.",
+      "docs": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/FTPData/UEditor/file/2026121/1768961091633/ESP32-2432S028%20Specifications-EN.pdf",
+      "url": "https://www.guition.com/esp32-display-module/2-8-inch-esp32-display-module",
+      "id": "guition-esp32-2432s028r"
+    }
+  ],
+  "projects": [
+    {
+      "id": "buddy-s3-216",
+      "title": "Claude Desktop Buddy",
+      "model": "ESP32-S3-Touch-AMOLED-2.16",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "PlatformIO · Arduino",
+      "goal": "Read recent messages and permission requests on a Bluetooth desk display.",
+      "parts": [
+        "Compatible Claude desktop app on macOS or Windows",
+        "Bluetooth LE host"
+      ],
+      "source": "https://github.com/vthinkxie/claude-desktop-buddy-esp32",
+      "evidence": "https://github.com/vthinkxie/claude-desktop-buddy-esp32#supported-boards",
+      "note": "The S3 firmware handles the rotated panel. Check the S3 label before selecting a build.",
+      "license": "MIT for code, artwork exceptions"
+    },
+    {
+      "id": "buddy-s3-175c",
+      "title": "Claude Desktop Buddy",
+      "model": "ESP32-S3-Touch-AMOLED-1.75C",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "PlatformIO · Arduino",
+      "goal": "Read recent messages and permission requests on a Bluetooth desk display.",
+      "parts": [
+        "Compatible Claude desktop app on macOS or Windows",
+        "Bluetooth LE host"
+      ],
+      "source": "https://github.com/vthinkxie/claude-desktop-buddy-esp32",
+      "evidence": "https://github.com/vthinkxie/claude-desktop-buddy-esp32#supported-boards",
+      "note": "The round screen uses safe insets. Check the edges of long prompts.",
+      "license": "MIT for code, artwork exceptions"
+    },
+    {
+      "id": "buddy-c6-216",
+      "title": "Claude Desktop Buddy",
+      "model": "ESP32-C6-Touch-AMOLED-2.16",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "PlatformIO · Arduino",
+      "goal": "Read recent messages and permission requests on a Bluetooth desk display.",
+      "parts": [
+        "Compatible Claude desktop app on macOS or Windows",
+        "Bluetooth LE host"
+      ],
+      "source": "https://github.com/vthinkxie/claude-desktop-buddy-esp32",
+      "evidence": "https://github.com/vthinkxie/claude-desktop-buddy-esp32#supported-boards",
+      "note": "Use the dedicated C6 target. Its memory and controls differ from the S3 version.",
+      "license": "MIT for code, artwork exceptions"
+    },
+    {
+      "id": "buddy-s3-18",
+      "title": "Claude Desktop Buddy",
+      "model": "ESP32-S3-Touch-AMOLED-1.8",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "PlatformIO · Arduino",
+      "goal": "Read recent messages and permission requests on a Bluetooth desk display.",
+      "parts": [
+        "Compatible Claude desktop app on macOS or Windows",
+        "Bluetooth LE host"
+      ],
+      "source": "https://github.com/vthinkxie/claude-desktop-buddy-esp32",
+      "evidence": "https://github.com/vthinkxie/claude-desktop-buddy-esp32#supported-boards",
+      "note": "Select the rectangular S3 target. The C5 model has a different processor.",
+      "license": "MIT for code, artwork exceptions"
+    },
+    {
+      "id": "clawdmeter-plus",
+      "title": "Clawdmeter Plus",
+      "model": "ESP32-S3-Touch-AMOLED-2.16",
+      "category": "display",
+      "kind": "firmware",
+      "stack": "PlatformIO · Python",
+      "goal": "Show Claude Code usage and background agent status on a desk display.",
+      "parts": [
+        "Mac with Bluetooth LE",
+        "Python companion service",
+        "Claude Code account"
+      ],
+      "source": "https://github.com/sorryhumans/clawdmeter-plus",
+      "evidence": "https://github.com/sorryhumans/clawdmeter-plus/blob/main/README.md",
+      "note": "Review Mac permissions before using the companion. Its documentation calls the screen round, so check the panel against the board model.",
+      "license": "Mixed, check upstream notices"
+    },
+    {
+      "id": "c5-environment",
+      "title": "Room temperature and humidity",
+      "model": "ESP32-C5-LCD-2.73",
+      "category": "sensors",
+      "kind": "example",
+      "stack": "Arduino",
+      "goal": "Read temperature and relative humidity from the onboard SHTC3 sensor.",
+      "parts": [],
+      "source": "https://docs.waveshare.com/ESP32-C5-LCD-2.73/Arduino#arduino-05-shtc3",
+      "evidence": "https://docs.waveshare.com/ESP32-C5-LCD-2.73",
+      "note": "Open the 05_shtc3 sketch and check the sensor ID before interpreting readings.",
+      "license": "Unknown"
+    },
+    {
+      "id": "c5-motion",
+      "title": "Motion sensor reader",
+      "model": "ESP32-C5-Touch-LCD-1.54",
+      "category": "sensors",
+      "kind": "example",
+      "stack": "Arduino",
+      "goal": "Read three axes each of acceleration and angular velocity from the BMI270.",
+      "parts": [],
+      "source": "https://docs.waveshare.net/ESP32-C5-Touch-LCD-1.54/Development-Environment-Setup-Arduino/#arduino-04-bmi270",
+      "evidence": "https://docs.waveshare.net/ESP32-C5-Touch-LCD-1.54/",
+      "note": "Use 04_bmi270 in the Chinese documentation. Turn the board to compare the readings.",
+      "license": "Unknown"
+    },
+    {
+      "id": "c6-mic",
+      "title": "Record and play back audio",
+      "model": "ESP32-C6-Touch-AMOLED-2.16",
+      "category": "audio",
+      "kind": "example",
+      "stack": "Arduino",
+      "goal": "Check the built-in microphones and speaker with a short recording.",
+      "parts": [],
+      "source": "https://docs.waveshare.com/ESP32-C6-Touch-AMOLED-2.16/Arduino#07_audio_test",
+      "evidence": "https://docs.waveshare.com/ESP32-C6-Touch-AMOLED-2.16",
+      "note": "Find Audio_Test by name. The example table and detailed section use different numbering.",
+      "license": "Unknown"
+    },
+    {
+      "id": "lr1121-ping",
+      "title": "LoRa link check",
+      "model": "ESP32-S3-LR1121-ePaper-2.13",
+      "category": "network",
+      "kind": "example",
+      "stack": "Arduino",
+      "goal": "Check point-to-point packet exchange between two compatible radio boards.",
+      "parts": [
+        "Second compatible LR1121 board",
+        "Matching antennas"
+      ],
+      "source": "https://docs.waveshare.com/ESP32-S3-LR1121-ePaper-2.13/Arduino#lora-pingpong",
+      "evidence": "https://docs.waveshare.com/ESP32-S3-LR1121-ePaper-2.13",
+      "note": "Use 06_lr1121_pingpong with matched hardware and an authorized regional configuration.",
+      "license": "Unknown"
+    },
+    {
+      "id": "s31-speaker",
+      "title": "Touchscreen Bluetooth speaker",
+      "model": "ESP32-S31-Touch-LCD-4.3C",
+      "category": "audio",
+      "kind": "example",
+      "stack": "ESP-IDF",
+      "goal": "Stream audio over Bluetooth and show playback controls with LVGL.",
+      "parts": [
+        "Compatible speaker",
+        "Bluetooth audio source"
+      ],
+      "source": "https://docs.waveshare.com/ESP32-S31-Touch-LCD-4.3C/ESP-IDF#bluetooth-speaker",
+      "evidence": "https://docs.waveshare.com/ESP32-S31-Touch-LCD-4.3C",
+      "note": "Check the speaker connector and select 15_bluetooth_speaker for the S31 board.",
+      "license": "Unknown"
+    },
+    {
+      "id": "c425-scanner",
+      "title": "C425 keypad scanner",
+      "model": "ESP32-S3-Zero",
+      "category": "control",
+      "kind": "example",
+      "stack": "MicroPython",
+      "goal": "Read the contact pair behind each key and flag stuck or simultaneous presses.",
+      "parts": [
+        "C425 passive 4×4 keypad",
+        "8 jumper wires",
+        "Header pins if needed"
+      ],
+      "source": "https://github.com/jimbokl/kitmorph/blob/main/scanner/src/c425.py",
+      "evidence": "https://docs.waveshare.com/ESP32-S3-Zero",
+      "note": "The example assumes GPIO 4–11. Check the exact board and map all 16 positions. The workshop unit’s manufacturer is unconfirmed.",
+      "license": "MIT"
+    },
+    {
+      "id": "gamecube-zero",
+      "title": "GameCube USB adapter",
+      "model": "ESP32-S3-Zero",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "TinyUSB",
+      "goal": "Connect up to four wired GameCube controllers to a compatible USB host.",
+      "parts": [
+        "Controller sockets",
+        "Pull-up resistors",
+        "GameCube controller",
+        "Compatible host"
+      ],
+      "source": "https://github.com/loopj/usb-gamecube-controller-adapter",
+      "evidence": "https://github.com/loopj/usb-gamecube-controller-adapter#installation",
+      "note": "Check the port mapping for the S3 image and your controller connectors.",
+      "license": "MIT"
+    },
+    {
+      "id": "gamecube-pico",
+      "title": "GameCube USB adapter",
+      "model": "RP2350-Zero",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "TinyUSB",
+      "goal": "Use a wired controller as a USB gamepad with a compatible console or emulator.",
+      "parts": [
+        "Controller sockets",
+        "Pull-up resistors",
+        "GameCube controller",
+        "Compatible host"
+      ],
+      "source": "https://github.com/loopj/usb-gamecube-controller-adapter",
+      "evidence": "https://github.com/loopj/usb-gamecube-controller-adapter#installation",
+      "note": "Pick the Waveshare RP2350-Zero build and check its port mapping.",
+      "license": "MIT"
+    },
+    {
+      "id": "ugv-video",
+      "title": "Rover camera dashboard",
+      "model": "UGV Rover",
+      "category": "robotics",
+      "kind": "example",
+      "stack": "Python · Flask",
+      "goal": "View the rover camera in a browser using a Raspberry Pi and WebRTC.",
+      "parts": [
+        "Raspberry Pi with storage",
+        "Compatible camera",
+        "Rover battery pack",
+        "Browser on the local network"
+      ],
+      "source": "https://github.com/waveshareteam/ugv_rpi",
+      "evidence": "https://github.com/waveshareteam/ugv_rpi#basic-description",
+      "note": "This project runs on the Pi. Keep the matching chassis controller firmware and check video with the rover stationary.",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "s3-216-ble-keyboard-bridge",
+      "title": "Bluetooth Keyboard to USB Bridge",
+      "model": "ESP32-S3-Touch-AMOLED-2.16",
+      "category": "tools",
+      "kind": "firmware",
+      "stack": "Arduino / PlatformIO",
+      "goal": "Use a Bluetooth LE keyboard in a computer’s boot menu through a USB connection.",
+      "parts": [
+        "Bluetooth LE HID keyboard",
+        "Computer with a USB port"
+      ],
+      "source": "https://github.com/Serjik85/ESP32-Keyboard-Bridge",
+      "evidence": "https://github.com/Serjik85/ESP32-Keyboard-Bridge/blob/main/README.md",
+      "note": "Select the keyboard on the touchscreen and type the pairing PIN on the keyboard.",
+      "license": "MIT"
+    },
+    {
+      "id": "s3-216-spectrum-analyzer",
+      "title": "64-Band Audio Spectrum Analyzer",
+      "model": "ESP32-S3-Touch-AMOLED-2.16",
+      "category": "audio",
+      "kind": "example",
+      "stack": "ESP-IDF / LVGL",
+      "goal": "See how sound from the two onboard microphones spreads across 64 frequency bands.",
+      "parts": [],
+      "source": "https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.16/tree/main/examples/esp-idf/05_Spec_Analyzer",
+      "evidence": "https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.16/blob/main/examples/esp-idf/05_Spec_Analyzer/README.md",
+      "note": "Speak near the microphones and watch the bars and peak markers respond.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "s3-175c-badge-air-mouse",
+      "title": "The Badge Bluetooth Air Mouse",
+      "model": "ESP32-S3-Touch-AMOLED-1.75C",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "ESP-IDF",
+      "goal": "Move the cursor by pointing the badge or sliding a finger across its screen.",
+      "parts": [
+        "Computer with Bluetooth LE"
+      ],
+      "source": "https://github.com/curisama/The-Badge",
+      "evidence": "https://github.com/curisama/The-Badge/blob/main/README.md",
+      "note": "The firmware needs the 1.75C model with 32 MB of flash.",
+      "license": "MIT"
+    },
+    {
+      "id": "s3-175c-tilt-blocks",
+      "title": "Tilt-Controlled Blocks",
+      "model": "ESP32-S3-Touch-AMOLED-1.75C",
+      "category": "sensors",
+      "kind": "example",
+      "stack": "ESP-IDF / LVGL",
+      "goal": "Watch shapes slide downhill as the onboard accelerometer measures tilt.",
+      "parts": [],
+      "source": "https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75C/tree/main/examples/esp-idf/04_Immersive_block",
+      "evidence": "https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75C/blob/main/examples/esp-idf/04_Immersive_block/README.md",
+      "note": "Keep the board level during startup and press BOOT to recalibrate.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "p4-soknob-sonos-remote",
+      "title": "SoKnob Sonos Remote",
+      "model": "ESP32-P4-Knob-Touch-AMOLED-1.75X",
+      "category": "audio",
+      "kind": "firmware",
+      "stack": "ESP-IDF / LVGL",
+      "goal": "Turn the ring to adjust Sonos volume and use the screen to select rooms and tracks.",
+      "parts": [
+        "Sonos speaker",
+        "2.4 GHz Wi-Fi",
+        "Phone for setup"
+      ],
+      "source": "https://github.com/OpenKnobDisplay/SoKnob",
+      "evidence": "https://github.com/OpenKnobDisplay/SoKnob/blob/main/docs/en/installation.md",
+      "note": "Connect the knob to the same local network as your speakers.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "p4-homeknob-iobroker",
+      "title": "HomeKnob Smart Home Dial",
+      "model": "ESP32-P4-Knob-Touch-AMOLED-1.75X",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "ESP-IDF",
+      "goal": "Control lights, blinds and scenes through ioBroker with a rotary dial.",
+      "parts": [
+        "ioBroker host with the homeknob adapter 0.0.7 or later",
+        "2.4 GHz Wi-Fi",
+        "Phone for setup"
+      ],
+      "source": "https://github.com/OpenKnobDisplay/HomeKnob",
+      "evidence": "https://github.com/OpenKnobDisplay/HomeKnob/blob/main/README.md",
+      "note": "Enter the six-digit code from the display in the adapter to pair the knob.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "p4-knob-usb-touch-display",
+      "title": "Round USB Touch Monitor",
+      "model": "ESP32-P4-Knob-Touch-AMOLED-1.75X",
+      "category": "display",
+      "kind": "example",
+      "stack": "ESP-IDF",
+      "goal": "Add a 466 × 466 display to a Windows desktop and send touch input back to the PC.",
+      "parts": [
+        "Windows 10 or 11 PC",
+        "Espressif USB Display Driver"
+      ],
+      "source": "https://github.com/waveshareteam/ESP32-P4-Knob-Touch-AMOLED-1.75/tree/main/examples/esp-idf/14_usb_display",
+      "evidence": "https://docs.waveshare.com/ESP32-P4-Knob-Touch-AMOLED-1.75X/ESP-IDF",
+      "note": "Use the adapter’s USB 2.0 connection and flip the plug if the PC cannot detect the display.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "s3-lcd4-stream32",
+      "title": "Stream32 Desktop Shortcut Pad",
+      "model": "ESP32-S3-Touch-LCD-4",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "ESP-IDF / Electron",
+      "goal": "Launch apps and trigger keyboard shortcuts from pages of custom touch buttons.",
+      "parts": [
+        "Windows, macOS or Linux computer running Stream32"
+      ],
+      "source": "https://github.com/FadyFaheem/Stream32",
+      "evidence": "https://github.com/FadyFaheem/Stream32/blob/main/docs/GETTING_STARTED.md",
+      "note": "Match the 4-inch firmware profile to the Rev 3.0 or Rev 4.0 marking on the board.",
+      "license": "MIT"
+    },
+    {
+      "id": "s3-lcd4-touch-i",
+      "title": "Touch-i Home Assistant Panel",
+      "model": "ESP32-S3-Touch-LCD-4",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "Arduino / LVGL",
+      "goal": "Manage lights, climate and media from a wall panel that syncs rooms with Home Assistant.",
+      "parts": [
+        "Home Assistant host with HACS and the Touch-i integration",
+        "2.4 GHz Wi-Fi"
+      ],
+      "source": "https://github.com/joelvarun/ioteverythin-display",
+      "evidence": "https://github.com/joelvarun/ioteverythin-display/blob/master/README.md",
+      "note": "The project targets the V4 board with the CH32V003 expander.",
+      "license": "MIT"
+    },
+    {
+      "id": "s3-epaper154-pala-one",
+      "title": "Pala One Pocket Reader",
+      "model": "ESP32-S3-ePaper-1.54",
+      "category": "display",
+      "kind": "firmware",
+      "stack": "Arduino / PlatformIO",
+      "goal": "Upload TXT files or DRM-free EPUB books and read them offline with one-button controls.",
+      "parts": [
+        "Wi-Fi phone or computer with a browser for book uploads"
+      ],
+      "source": "https://github.com/gregorybeal/pala-one-waveshare",
+      "evidence": "https://github.com/gregorybeal/pala-one-waveshare/blob/main/README.md",
+      "note": "The reader requires V2 hardware with 8 MB of flash and is for personal or educational use.",
+      "license": "Unknown"
+    },
+    {
+      "id": "s3-lcd349-phosphor-weather",
+      "title": "Phosphor Weather Clock",
+      "model": "ESP32-S3-Touch-LCD-3.49",
+      "category": "display",
+      "kind": "firmware",
+      "stack": "Arduino",
+      "goal": "Show local time and a three-day Open-Meteo forecast on a retro desk display.",
+      "parts": [
+        "2.4 GHz Wi-Fi with internet access",
+        "Phone for setup"
+      ],
+      "source": "https://github.com/melihkoray/phosphor",
+      "evidence": "https://github.com/melihkoray/phosphor/blob/main/README.md",
+      "note": "The author tested V2 hardware marked Rev1.1 on the circuit board.",
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "s3-lcd349-tomato32",
+      "title": "Tomato32 Focus Timer",
+      "model": "ESP32-S3-Touch-LCD-3.49",
+      "category": "tools",
+      "kind": "firmware",
+      "stack": "ESP-IDF / LVGL",
+      "goal": "Cycle through focus sessions and breaks with three adjustable timer profiles.",
+      "parts": [],
+      "source": "https://github.com/einoko/Tomato32",
+      "evidence": "https://github.com/einoko/Tomato32/blob/main/README.md",
+      "note": "Press BOOT to open settings and try a one-minute focus session.",
+      "license": "Unknown"
+    },
+    {
+      "id": "p4-lcd4b-p3a-art-frame",
+      "title": "p3a Pixel Art Frame",
+      "model": "ESP32-P4-WIFI6-Touch-LCD-4B",
+      "category": "display",
+      "kind": "firmware",
+      "stack": "ESP-IDF",
+      "goal": "Cycle through your own GIFs and pixel art on a square touchscreen.",
+      "parts": [
+        "microSD card of at least 4 GB",
+        "Small screwdriver"
+      ],
+      "source": "https://github.com/fabkury/p3a",
+      "evidence": "https://github.com/fabkury/p3a/blob/main/docs/QUICK-START.md",
+      "note": "Remove the back plate to insert the card and use the UART port for flashing.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "s3-rlcd42b-indoor-climate",
+      "title": "Indoor Climate History Display",
+      "model": "ESP32-S3-Touch-RLCD-4.2B",
+      "category": "sensors",
+      "kind": "firmware",
+      "stack": "ESP-IDF",
+      "goal": "Track indoor temperature and humidity with daily and weekly charts on a reflective screen.",
+      "parts": [],
+      "source": "https://github.com/ljishen/ESP32-S3-Touch-RLCD-4.2B",
+      "evidence": "https://github.com/ljishen/ESP32-S3-Touch-RLCD-4.2B/blob/main/README_EN.md",
+      "note": "Open the Home app in a well-lit room because the display has no backlight.",
+      "license": "MIT"
+    },
+    {
+      "id": "p4-lcd7b-video-loop",
+      "title": "Seven-Inch Video Loop Player",
+      "model": "ESP32-P4-WIFI6-Touch-LCD-7B",
+      "category": "display",
+      "kind": "example",
+      "stack": "ESP-IDF",
+      "goal": "Loop a local video on the 1024 × 600 screen without a computer.",
+      "parts": [
+        "FAT-formatted microSD card"
+      ],
+      "source": "https://github.com/waveshareteam/ESP32-P4-WIFI6-Touch-LCD-7B/tree/main/examples/esp-idf/18_mp4_player",
+      "evidence": "https://github.com/waveshareteam/ESP32-P4-WIFI6-Touch-LCD-7B/blob/main/examples/esp-idf/18_mp4_player/README.md",
+      "note": "Save an MJPEG video as test_video.mp4 in the root of the card.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "s3-epaper169-bmp-gallery",
+      "title": "Six-Color E-Paper Photo Album",
+      "model": "ESP32-S3-ePaper-1.69-ER2",
+      "category": "display",
+      "kind": "example",
+      "stack": "Arduino",
+      "goal": "Browse photos stored on a memory card by pressing BOOT or KEY.",
+      "parts": [
+        "microSD card"
+      ],
+      "source": "https://github.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/tree/main/examples/arduino/examples/05_SD_Test",
+      "evidence": "https://github.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/blob/main/examples/arduino/examples/05_SD_Test/README.md",
+      "note": "Place uncompressed 400 × 400, 24-bit BMP images in the /img folder.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "s3-zero-macropad3",
+      "title": "Nine-key USB and Bluetooth macropad",
+      "model": "ESP32-S3-Zero",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "ESP-IDF 5.4",
+      "goal": "Map shortcuts and media controls in a browser and switch profiles with the dial.",
+      "parts": [
+        "9 momentary switches",
+        "Rotary encoder with push switch",
+        "Hookup wire",
+        "USB or Bluetooth keyboard host"
+      ],
+      "source": "https://github.com/boa-pe/MacroPad3BoaRework",
+      "evidence": "https://github.com/boa-pe/MacroPad3BoaRework/blob/main/main/board.h",
+      "note": "Hold key 1 at power-up to open Wi-Fi setup.",
+      "license": "MIT"
+    },
+    {
+      "id": "s3-zero-makro-pad",
+      "title": "USB number pad with a volume dial",
+      "model": "ESP32-S3-Zero",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "Arduino",
+      "goal": "Switch between number keys and Windows shortcuts while the dial controls volume.",
+      "parts": [
+        "9 MX switches",
+        "9 1N4148 diodes",
+        "KY-040 rotary encoder",
+        "Hookup wire",
+        "Windows PC"
+      ],
+      "source": "https://github.com/George3235/Makro_Pad",
+      "evidence": "https://github.com/George3235/Makro_Pad#komponenter-bom",
+      "note": "Point each diode’s striped end toward the matrix column.",
+      "license": "MIT"
+    },
+    {
+      "id": "s3-audio-internet-radio",
+      "title": "Clap-controlled internet radio",
+      "model": "ESP32-S3-AUDIO-Board",
+      "category": "audio",
+      "kind": "firmware",
+      "stack": "Arduino",
+      "goal": "Save stations in a browser and clap twice to start or stop playback.",
+      "parts": [
+        "2.4 GHz Wi-Fi with internet access",
+        "Phone or computer with a browser"
+      ],
+      "source": "https://github.com/sewep/waveshare-s3-audio-radio",
+      "evidence": "https://github.com/sewep/waveshare-s3-audio-radio/blob/main/radio/radio.ino",
+      "note": "On first boot, join the Radio hotspot and open the address in its name.",
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "s3-audio-assist",
+      "title": "Home Assistant voice satellite",
+      "model": "ESP32-S3-AUDIO-Board",
+      "category": "audio",
+      "kind": "firmware",
+      "stack": "ESPHome",
+      "goal": "Use a wake word to control your home and hear spoken replies through the speaker.",
+      "parts": [
+        "Home Assistant with an Assist pipeline",
+        "2.4 GHz Wi-Fi"
+      ],
+      "source": "https://github.com/MichalZaniewicz/esphome-waveshare-esp32-s3-audio-va",
+      "evidence": "https://github.com/MichalZaniewicz/esphome-waveshare-esp32-s3-audio-va/blob/main/waveshare-va.yaml",
+      "note": "Build waveshare-va.yaml with ESPHome 2026.12.1 or later.",
+      "license": "MIT"
+    },
+    {
+      "id": "s3-audio-beat-sensor",
+      "title": "Music tempo and beat sensor",
+      "model": "ESP32-S3-AUDIO-Board",
+      "category": "sensors",
+      "kind": "firmware",
+      "stack": "ESPHome",
+      "goal": "Feed live tempo and beat events from the microphones into Home Assistant automations.",
+      "parts": [
+        "Home Assistant",
+        "2.4 GHz Wi-Fi"
+      ],
+      "source": "https://github.com/absent42/esphome-audio-reactive",
+      "evidence": "https://github.com/absent42/esphome-audio-reactive#waveshare-esp32-s3-audio-board",
+      "note": "Use K1 to calibrate a quiet room and K2 while music plays.",
+      "license": "MIT"
+    },
+    {
+      "id": "s3-matrix-kaleidobox",
+      "title": "KaleidoBox pixel art frame",
+      "model": "ESP32-S3-RGB-Matrix",
+      "category": "display",
+      "kind": "firmware",
+      "stack": "ESP-IDF",
+      "goal": "Draw in a browser or upload a photo and turn it into a moving kaleidoscope.",
+      "parts": [
+        "Waveshare RGB-Matrix-P2-64x64 HUB75 panel",
+        "Panel power supply and leads",
+        "2.4 GHz Wi-Fi",
+        "Phone or computer with a browser"
+      ],
+      "source": "https://github.com/ccmpbll/kaleidobox",
+      "evidence": "https://github.com/ccmpbll/kaleidobox/blob/main/main/board_pins.h",
+      "note": "Add a microSD card to save images to the gallery.",
+      "license": "MIT"
+    },
+    {
+      "id": "s3-poe-mqtt-io",
+      "title": "Eight-channel MQTT controller",
+      "model": "ESP32-S3-POE-ETH-8DI-8DO",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "ESP-IDF",
+      "goal": "Publish digital input changes and switch individual outputs over MQTT.",
+      "parts": [
+        "MQTT broker",
+        "Ethernet cable and local network",
+        "Browser for setup"
+      ],
+      "source": "https://github.com/hennejg/waveshare-ESP32-S3-io",
+      "evidence": "https://github.com/hennejg/waveshare-ESP32-S3-io#hardware-descrption",
+      "note": "Select the Full firmware and test the onboard LED before connecting loads.",
+      "license": "MIT"
+    },
+    {
+      "id": "s3-serial-web-terminal",
+      "title": "Wireless RS485 and RS232 terminal",
+      "model": "ESP32-S3-RS485-RS232",
+      "category": "tools",
+      "kind": "example",
+      "stack": "ESP-IDF 5.5.2",
+      "goal": "Exchange serial data from a browser and schedule RS485 messages with the onboard clock.",
+      "parts": [
+        "RS485 or RS232 device",
+        "Matching serial cable or wires",
+        "Wi-Fi phone or computer"
+      ],
+      "source": "https://github.com/waveshareteam/ESP32-S3-RS485-RS232/tree/main/examples/esp-idf/01_WIFI_AP",
+      "evidence": "https://docs.waveshare.com/ESP32-S3-RS485-RS232/ESP-IDF#01_wifi_ap",
+      "note": "Both ports start at 9600 baud with 8N1 framing.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "s3-a7670e-http-post",
+      "title": "Cellular HTTP test client",
+      "model": "ESP32-S3-A7670E-4G",
+      "category": "network",
+      "kind": "example",
+      "stack": "ESP-IDF",
+      "goal": "Send a test message over 4G and inspect the server response in the serial monitor.",
+      "parts": [
+        "4G antenna",
+        "Active data SIM with local LTE coverage",
+        "Computer with a serial monitor"
+      ],
+      "source": "https://docs.waveshare.com/ESP32-S3-A7670E-4G/ESP-IDF#location-and-network-communication-examples",
+      "evidence": "https://docs.waveshare.com/ESP32-S3-A7670E-4G/ESP-IDF#http",
+      "note": "Set your carrier’s APN in the HTTP example for your board revision.",
+      "license": "Unknown"
+    },
+    {
+      "id": "c6-zero-motion-light",
+      "title": "Motion-activated night light",
+      "model": "ESP32-C6-Zero",
+      "category": "sensors",
+      "kind": "example",
+      "stack": "Arduino + FastLED",
+      "goal": "Light a strip when someone passes and turn it off after five seconds without motion.",
+      "parts": [
+        "PIR motion sensor",
+        "8-pixel WS2812 strip",
+        "Jumper wires"
+      ],
+      "source": "https://github.com/waveshareteam/ESP32-C6-Zero-Basic-Kit/tree/main/Arduino/13-Fun-Projects/PIRPresenceLight",
+      "evidence": "https://github.com/waveshareteam/ESP32-C6-Zero-Basic-Kit/blob/main/Arduino/13-Fun-Projects/PIRPresenceLight/PIRPresenceLight.ino",
+      "note": "Connect the PIR signal to GPIO22 and the LED data input to GPIO21.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "h2-zero-zigbee-switch",
+      "title": "Two-board Zigbee light switch",
+      "model": "ESP32-H2-Zero",
+      "category": "control",
+      "kind": "example",
+      "stack": "Arduino",
+      "goal": "Press BOOT on one board to toggle the other board’s RGB LED over Zigbee.",
+      "parts": [
+        "Second ESP32-H2-Zero"
+      ],
+      "source": "https://github.com/waveshareteam/ESP32-H2-Zero/tree/main/Arduino/04_Zigbee",
+      "evidence": "https://docs.waveshare.com/ESP32-H2-Zero/Arduino#arduino-04-zigbee",
+      "note": "Select ZCZR mode for the switch and ED mode for the light.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "c5-zero-fpvgate",
+      "title": "FPV drone lap timer",
+      "model": "ESP32-C5-Zero",
+      "category": "tools",
+      "kind": "firmware",
+      "stack": "PlatformIO + ESP-IDF",
+      "goal": "Time laps for up to eight pilots by measuring their 5.8 GHz video signals.",
+      "parts": [
+        "FPV drone with a supported 5.8 GHz video transmitter",
+        "Computer with Chrome or Edge"
+      ],
+      "source": "https://github.com/LouisHitchcock/FPVGateC5MK",
+      "evidence": "https://github.com/LouisHitchcock/FPVGateC5MK#get-started",
+      "note": "Choose the c5zero image for USB and calibrate with a test pass.",
+      "license": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "id": "p4-nano-camera-stream",
+      "title": "Wi-Fi camera with browser snapshots",
+      "model": "ESP32-P4-NANO-WIFI6-DB",
+      "category": "network",
+      "kind": "guide",
+      "stack": "ESP-IDF 5.5.6",
+      "goal": "Stream video from an OV5647 camera and capture JPEG stills on the local network.",
+      "parts": [
+        "OV5647 camera and 15-pin ribbon cable",
+        "3 jumper wires for C5 setup",
+        "Wi-Fi antenna and network",
+        "Phone or computer with a browser"
+      ],
+      "source": "https://github.com/williamseo/p4-c5-camera",
+      "evidence": "https://github.com/williamseo/p4-c5-camera#verified-compatibility-matrix",
+      "note": "The author tested KIT-A with P4 revision 3.1 and C5 firmware 2.12.9.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "p4-nano-thread-router",
+      "title": "Ethernet Thread border router",
+      "model": "ESP32-P4-NANO-WIFI6-DB",
+      "category": "network",
+      "kind": "firmware",
+      "stack": "ESP-IDF + OpenThread",
+      "goal": "Connect Thread devices to your wired home network using the onboard C5 radio.",
+      "parts": [
+        "2.4 GHz antenna",
+        "Ethernet cable and DHCP network",
+        "Computer with a browser"
+      ],
+      "source": "https://github.com/t3hk0d3/esp32-p4-otbr",
+      "evidence": "https://github.com/t3hk0d3/esp32-p4-otbr#supported-boards",
+      "note": "Install c5_installer.bin first and then c5_rcp.bin for this board.",
+      "license": "AGPL-3.0-or-later"
+    },
+    {
+      "id": "s31-zero-wifi-throughput",
+      "title": "Wi-Fi throughput tester",
+      "model": "ESP32-S31-Zero",
+      "category": "tools",
+      "kind": "example",
+      "stack": "ESP-IDF",
+      "goal": "Measure TCP throughput and UDP packet loss between the board and a computer.",
+      "parts": [
+        "2.4 GHz Wi-Fi router",
+        "Computer running iperf 2.x"
+      ],
+      "source": "https://github.com/waveshareteam/ESP32-S31-Zero/tree/main/examples/esp-idf/12_wifi_performance",
+      "evidence": "https://docs.waveshare.com/ESP32-S31-Zero/ESP-IDF#wifi-performance",
+      "note": "Start the receiver first and use iperf 2.x on the computer.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "cardputer-tv-remote",
+      "title": "Infrared TV remote",
+      "model": "M5Stack Cardputer",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "PlatformIO + Arduino",
+      "goal": "Control TV volume, channels and menus from the pocket keyboard.",
+      "parts": [
+        "TV with a supported infrared protocol"
+      ],
+      "source": "https://github.com/Alexxdal/UniversalRemote",
+      "evidence": "https://github.com/Alexxdal/UniversalRemote/blob/main/src/main.cpp",
+      "note": "Press Fn to select the TV brand, then try S to raise the volume.",
+      "license": "MIT"
+    },
+    {
+      "id": "cardputer-wav-recorder",
+      "title": "Pocket voice memo recorder",
+      "model": "M5Stack Cardputer",
+      "category": "audio",
+      "kind": "example",
+      "stack": "Arduino",
+      "goal": "Save short voice notes as 16 kHz WAV files and play them through the built-in speaker.",
+      "parts": [
+        "microSD card"
+      ],
+      "source": "https://github.com/m5stack/M5Cardputer/tree/master/examples/Basic/mic_wav_record",
+      "evidence": "https://github.com/m5stack/M5Cardputer/blob/master/examples/Basic/mic_wav_record/mic_wav_record.ino",
+      "note": "Click button A to record, then press Enter to play the selected file.",
+      "license": "MIT"
+    },
+    {
+      "id": "cardputer-usb-keyboard",
+      "title": "Mini USB keyboard",
+      "model": "M5Stack Cardputer",
+      "category": "tools",
+      "kind": "example",
+      "stack": "Arduino",
+      "goal": "Type on a connected computer using the Cardputer's physical keys.",
+      "parts": [
+        "Computer with USB keyboard support"
+      ],
+      "source": "https://github.com/m5stack/M5Cardputer/tree/master/examples/Basic/keyboard/usbKeyboard",
+      "evidence": "https://github.com/m5stack/M5Cardputer/blob/master/examples/Basic/keyboard/usbKeyboard/usbKeyboard.ino",
+      "note": "Open a text editor and check that Shift and a letter produce a capital.",
+      "license": "MIT"
+    },
+    {
+      "id": "cores3-home-assistant-voice",
+      "title": "Touchscreen voice assistant",
+      "model": "M5Stack CoreS3",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "ESPHome",
+      "goal": "Control your home by voice and see the assistant's status on the CoreS3 screen.",
+      "parts": [
+        "Home Assistant with an Assist pipeline",
+        "2.4 GHz Wi-Fi"
+      ],
+      "source": "https://github.com/m5stack/esphome-yaml/blob/main/examples/voice-assistant/cores3.factory.yaml",
+      "evidence": "https://docs.m5stack.com/en/homeassistant/applications/voice_assistant/cores3",
+      "note": "Assign the device a room, wake word and Assist pipeline in Home Assistant.",
+      "license": "MIT"
+    },
+    {
+      "id": "cores3-light-proximity-meter",
+      "title": "Light and proximity meter",
+      "model": "M5Stack CoreS3",
+      "category": "sensors",
+      "kind": "example",
+      "stack": "Arduino",
+      "goal": "Read ambient light and proximity values from the built-in LTR-553 sensor.",
+      "parts": [],
+      "source": "https://github.com/m5stack/M5CoreS3/tree/main/examples/Basic/ltr553",
+      "evidence": "https://github.com/m5stack/M5CoreS3/blob/main/examples/Basic/ltr553/ltr553.ino",
+      "note": "Move your hand toward the sensor below the display and watch both readings change.",
+      "license": "MIT"
+    },
+    {
+      "id": "atoms3-i2c-tester",
+      "title": "Pocket I2C address finder",
+      "model": "M5Stack AtomS3",
+      "category": "tools",
+      "kind": "example",
+      "stack": "Arduino",
+      "goal": "Identify the hexadecimal address of a connected I2C module on the tiny screen.",
+      "parts": [
+        "Compatible I2C module",
+        "HY2.0-4P cable"
+      ],
+      "source": "https://github.com/m5stack/M5AtomS3/tree/main/examples/Advanced/I2C_Tester",
+      "evidence": "https://github.com/m5stack/M5AtomS3/blob/main/examples/Advanced/I2C_Tester/I2C_Tester.ino",
+      "note": "The example uses GPIO 2 for SDA and GPIO 1 for SCL on the external port.",
+      "license": "MIT"
+    },
+    {
+      "id": "atoms3-bluetooth-proxy",
+      "title": "Home Assistant Bluetooth proxy",
+      "model": "M5Stack AtomS3",
+      "category": "network",
+      "kind": "firmware",
+      "stack": "ESPHome",
+      "goal": "Bring a distant Bluetooth sensor within reach of Home Assistant over Wi-Fi.",
+      "parts": [
+        "Home Assistant",
+        "2.4 GHz Wi-Fi",
+        "Compatible Bluetooth LE sensor"
+      ],
+      "source": "https://github.com/yoziru/esphome-m5-btproxy",
+      "evidence": "https://github.com/yoziru/esphome-m5-btproxy/blob/main/esphome-m5-btproxy-m5stack-atoms3.dashboard.yml",
+      "note": "Select the standard AtomS3 package and place the board near the sensor.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "atom-echo-voice-timer",
+      "title": "Hands-free kitchen timer",
+      "model": "M5Stack ATOM Echo",
+      "category": "audio",
+      "kind": "firmware",
+      "stack": "ESPHome",
+      "goal": "Set a timer by voice and hear the alarm on the miniature speaker.",
+      "parts": [
+        "Home Assistant with an Assist pipeline",
+        "2.4 GHz Wi-Fi"
+      ],
+      "source": "https://github.com/esphome/wake-word-voice-assistants/tree/main/m5stack-atom-echo",
+      "evidence": "https://github.com/esphome/wake-word-voice-assistants/blob/main/m5stack-atom-echo/m5stack-atom-echo.yaml",
+      "note": "Say the configured wake word and ask for a ten-second timer.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "atom-echo-media-player",
+      "title": "Home announcement speaker",
+      "model": "M5Stack ATOM Echo",
+      "category": "audio",
+      "kind": "firmware",
+      "stack": "ESPHome",
+      "goal": "Send spoken reminders from Home Assistant to a speaker in another room.",
+      "parts": [
+        "Home Assistant with text-to-speech",
+        "2.4 GHz Wi-Fi"
+      ],
+      "source": "https://github.com/esphome/media-players/blob/main/m5stack/m5stack-atom-echo.yaml",
+      "evidence": "https://github.com/esphome/media-players/blob/main/m5stack/m5stack-atom-echo.factory.yaml",
+      "note": "Select the Echo as the media player for a short test announcement.",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "t-display-s3-weather-clock",
+      "title": "Weather clock with hourly graphs",
+      "model": "LILYGO T-Display-S3",
+      "category": "display",
+      "kind": "firmware",
+      "stack": "PlatformIO + Arduino",
+      "goal": "Check the time and page through two days of temperature, wind and rain forecasts.",
+      "parts": [
+        "2.4 GHz Wi-Fi with internet access",
+        "WeatherAPI.com API key"
+      ],
+      "source": "https://github.com/ExitStatus/DigitalClockS3",
+      "evidence": "https://github.com/ExitStatus/DigitalClockS3/blob/main/README.md",
+      "note": "Set the location and API key in secrets.ini before building.",
+      "license": "MIT"
+    },
+    {
+      "id": "t-display-s3-pc-monitor",
+      "title": "Wireless PC performance monitor",
+      "model": "LILYGO T-Display-S3",
+      "category": "display",
+      "kind": "firmware",
+      "stack": "Arduino",
+      "goal": "Watch CPU load and memory use on a separate desk display while you work.",
+      "parts": [
+        "Windows or Linux computer running the CPU Monitor Jr service",
+        "2.4 GHz Wi-Fi"
+      ],
+      "source": "https://github.com/roblatour/CPUMonitorJr",
+      "evidence": "https://github.com/roblatour/CPUMonitorJr/blob/main/Arduino_CPUMonitorJr_v2_TFT/Arduino_CPUMonitorJr_v2_TFT.ino",
+      "note": "Build the v2 TFT sketch with the TFT_eSPI library from LILYGO.",
+      "license": "MIT"
+    },
+    {
+      "id": "cyd-klipper-monitor",
+      "title": "Klipper print monitor",
+      "model": "GUITION ESP32-2432S028R",
+      "category": "tools",
+      "kind": "firmware",
+      "stack": "PlatformIO + Arduino",
+      "goal": "Check 3D print progress and temperatures from a wireless touchscreen.",
+      "parts": [
+        "Klipper 3D printer with Moonraker",
+        "2.4 GHz Wi-Fi"
+      ],
+      "source": "https://github.com/suchmememanyskill/CYD-Klipper",
+      "evidence": "https://github.com/suchmememanyskill/CYD-Klipper/blob/master/CYD-Klipper/platformio.ini",
+      "note": "Match the ESP32-2432S028R hardware revision to the installer target.",
+      "license": "GPL-3.0-only"
+    },
+    {
+      "id": "cyd-home-control-panel",
+      "title": "Eight-button home control panel",
+      "model": "GUITION ESP32-2432S028R",
+      "category": "control",
+      "kind": "firmware",
+      "stack": "ESPHome",
+      "goal": "Switch lights and blinds by touch and check room temperatures between taps.",
+      "parts": [
+        "Home Assistant with configured entities",
+        "2.4 GHz Wi-Fi"
+      ],
+      "source": "https://github.com/gubas/cyd_HA",
+      "evidence": "https://github.com/gubas/cyd_HA/blob/main/README.md",
+      "note": "Set your entity IDs in cyd_ha/substitutions.yaml and test a single light first.",
+      "license": "GPL-2.0-only"
+    }
+  ]
+}

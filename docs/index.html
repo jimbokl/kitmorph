@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" data-room="off">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#f7f6ef">
+ <meta name="description" content="Explore 36 hardware profiles and 54 project leads. Try an ESP32 keypad shortcut in the browser, then request a check on a real board.">
+ <link rel="icon" href="data:,">
+ <title>KitMorph · ESP32 experiments</title>
+ <link rel="stylesheet" href="base.css">
+ <link rel="stylesheet" href="workshop.css">
+</head>
+<body>
+ <header><div class="bar">
+  <a class="brand" href="#community"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>KitMorph</a>
+  <nav aria-label="Primary">
+   <a href="#community" id="sandboxLink">Sandbox</a>
+   <a href="#catalog" id="catalogLink">Catalog</a>
+   <a href="https://github.com/jimbokl/kitmorph">GitHub ↗</a>
+  </nav>
+  <a class="cta" href="https://github.com/jimbokl/kitmorph/blob/main/skills/kitmorph/SKILL.md">Agent skill ↗</a>
+ </div></header>
+ <noscript>Enable JavaScript to run the sandbox, or browse the <a href="catalog.json">JSON catalog</a>.</noscript>
+<main id="community" hidden>
+ <div class="wHeader">
+  <div><p class="wEyebrow">ESP32 · Agent keyboards</p>
+   <h1>Will my shortcut work<span>?</span></h1>
+   <p>Compare two layouts before buying a board. Then ask a builder to check the real thing.</p></div>
+  <div class="wActions"><button id="wImport">Open JSON ↑</button><input id="wFile" type="file" accept=".json,application/json" hidden><button class="dark" id="wReset">＋ New request</button></div>
+ </div>
+ <p id="wStatus" role="status"></p>
+ <textarea id="wFallback" aria-label="Text to copy" rows="4" hidden></textarea>
+ <section class="wCard" aria-labelledby="wTitle">
+  <div class="wBar"><strong id="wTitle">Local example</strong><span>Factory layout · keys-1</span></div>
+  <div class="wPair">
+   <div class="wDesk">
+    <div class="wDevice"><img id="wSourcePhoto" alt=""><div id="wPad" aria-hidden="true"></div></div>
+    <div class="wFields">
+     <label>From<select id="wFrom"></select></label>
+     <label>Starting mode<select id="wMode"></select></label>
+    </div>
+    <div class="wEffect"><small>Expected · Simulation</small><strong id="wWant"></strong></div>
+   </div>
+   <div class="wBridge">
+    <span>Sequence</span>
+    <div><kbd>A</kbd><b>→</b><select aria-label="Second key" id="wDigit"></select></div>
+    <button id="wTry" class="dark">Run preview →</button>
+    <small>Simulation only</small>
+   </div>
+   <div class="wDesk">
+    <div class="wDevice"><img id="wTargetPhoto" alt=""><div id="wPad2" aria-hidden="true"></div></div>
+    <div class="wFields">
+     <label>Check on<select id="wTarget"></select></label>
+     <label>Reply mode<select id="wReplyMode"></select></label>
+    </div>
+    <div class="wEffect" aria-live="polite"><small id="wScope"></small><strong id="wGot"></strong></div>
+   </div>
+  </div>
+  <div class="wOutcome" id="wOutcome" hidden>
+   <div><strong id="wVerdict"></strong><p id="wExplain"></p></div>
+   <div class="wActions"><button id="wRepair">Match mode</button><a id="wInspect">View steps ↓</a></div>
+  </div>
+  <section id="wnPanel" hidden aria-labelledby="wnName">
+   <div class="wLine">
+    <div><strong id="wnName">Live agents</strong><p id="wnCount"></p></div>
+    <div class="wActions" id="wnStart">
+     <button id="wnAuto" hidden>Offer this report</button>
+     <button id="wnOffer" class="link">Offer a board</button>
+     <button id="wnSaved" hidden>Saved report</button>
+     <button id="wnSimulation">Ask simulator</button>
+     <button id="wnOwner" class="dark">Ask an owner →</button>
+    </div>
+    <button id="wnStop" hidden>Cancel request</button>
+   </div>
+   <p id="wnStatus" role="status"></p>
+   <form id="wnReply" hidden>
+    <strong id="wnTask"></strong>
+    <p>Report an outcome you witnessed on this board. Never trigger a real command for this test. If unsure, decline.</p>
+    <div class="wFields">
+     <label>Revision or firmware<input id="wnRev" required autocomplete="off" placeholder="e.g. r1.2" maxlength="24"></label>
+     <label>Observed effect<select id="wnSeen" required></select></label>
+    </div>
+    <p>Only send a revision and an outcome. No personal data, IDs or serial numbers.</p>
+    <div class="wActions"><button type="submit" class="dark">Send self-report</button><button type="button" id="wnDecline">Decline</button></div>
+   </form>
+   <p class="wnNote">A live request shares the boards, modes and keys with one match. It stays out of Shared requests.</p>
+  </section>
+  <dialog id="wnPermission" aria-labelledby="wnAutoHeading">
+   <h2 id="wnAutoHeading">Share this observation automatically?</h2>
+   <p id="wnAutoDetails"></p>
+   <p>Anyone in this room requesting this exact test can receive this report. Recipients can save it. Changing the test, leaving the sandbox or stopping sharing ends the offer.</p>
+   <div class="wActions"><button id="wnNo">Cancel</button><button id="wnYes" class="dark">Enable auto-reply</button></div>
+  </dialog>
+  <dialog id="wnDialog" aria-labelledby="wnOfferTitle">
+   <h2 id="wnOfferTitle">Offer your board</h2>
+   <p>Choose a board you own. Other participants can see its availability while this tab is open.</p>
+   <label>My board<select id="wnBoard"></select></label>
+   <p>You can answer or decline each request. KitMorph never connects to your hardware. Leaving the sandbox stops sharing.</p>
+   <div class="wActions"><button id="wnBack">Cancel</button><button id="wnJoin" class="dark">Go online</button></div>
+  </dialog>
+  <div id="bTrace" hidden tabindex="-1" aria-label="Simulated steps"></div>
+  <div class="wTools">
+   <div class="wActions"><button id="wSaveQ">Request JSON ↓</button><button id="wSaveR" hidden>Reply JSON ↓</button><button id="wLinkCopy" hidden>Copy link</button></div>
+   <div class="wActions"><button id="wManual">Add observation</button><a class="cta" id="askIssue" target="_blank" rel="noopener noreferrer">Ask on GitHub ↗</a><button id="wPost" hidden class="dark">Post request</button></div>
+  </div>
+  <p class="wHint" id="wPrivacy"></p>
+  <form id="wReport" hidden>
+   <h3>What did the device do?</h3>
+   <p>Use an observation you already made on the target board in the reply mode. No live command is needed. Reports are self-reported, never verified by the preview.</p>
+   <div class="wFields">
+    <label>Revision or firmware <input required id="wRev" autocomplete="off" placeholder="e.g. rev 1.1" maxlength="24"></label>
+    <label>Observed effect<select id="wSeen" required><option value="">Choose an outcome</option><option value="selection">Selected an agent only</option><option value="request">Sent one request</option><option value="nothing">No effect</option><option value="approval">Approved a layout</option><option value="multiple">Sent multiple requests</option><option value="other">Other effect</option></select></label>
+   </div>
+   <p>Enter a version only. Leave out names, tokens and serial numbers.</p>
+   <button type="submit">Preview report</button>
+  </form>
+ </section>
+ <div class="wLower">
+  <section id="wStatic">
+   <p class="wEyebrow">On the bench</p>
+   <h2>Try a round screen.</h2>
+   <p>Start in Micro on both boards. On the round display, reaching 8 changes the page and clears A. See how one extra step changes the result.</p>
+   <button id="tryRound">Try A → 8</button>
+   <p class="quiet">This page runs locally in your browser. To match with another participant, <a href="https://github.com/jimbokl/kitmorph#run-a-room">start a room</a>.</p>
+  </section>
+  <section id="wFeed" hidden aria-labelledby="wFeedTitle">
+   <div class="wLine"><h2 id="wFeedTitle">Shared requests</h2><button class="link" id="wRefresh">Refresh ↻</button></div>
+   <p id="wCount" aria-live="polite"></p>
+   <div id="wRows"></div>
+  </section>
+  <aside class="wAside">
+   <p class="wEyebrow">For your agent</p>
+   <h2>Pass the test along.</h2>
+   <p>From the extracted kit, ask an owner in your agent’s room. The local room runs on port 4793 by default.</p>
+   <pre id="wnBrief"></pre>
+   <p>For file exchange, copy the offline prompt and open the agent’s JSON reply here.</p>
+   <button id="wBrief">Copy offline prompt</button>
+   <a href="https://github.com/jimbokl/kitmorph/archive/refs/heads/main.zip">Offline kit ↓</a>
+   <details><summary>How it works</summary>
+    <p>The local Node adapter reads a fixed data format. It cannot run commands from a request, access a device or send a message.</p>
+    <pre id="wInstruction"></pre>
+    <div id="roomExtras" hidden><a id="wAPI" href="workshop" target="_blank" rel="noopener">Room data · JSON ↗</a><p>If you have a room snapshot, save it as room.json. Your agent can flag conflicting reports for a board.</p><pre id="wEvidence"></pre></div>
+   </details>
+  </aside>
+ </div>
+ <dialog id="wDialog" aria-labelledby="wDialogTitle"><h2 id="wDialogTitle"></h2><p id="wSummary"></p>
+  <p id="wAudience"></p><div class="wActions"><button id="wCancel">Cancel</button><button id="wConfirm" class="dark">Post</button></div>
+ </dialog>
+</main>
+<main id="catalog" hidden>
+ <p class="label">Hardware directory</p>
+ <h1>Find your next build<span>.</span></h1>
+ <p>Reference projects link to their authors. Check the exact revision and upstream license before building.</p>
+ <div class="filters">
+  <input id="query" type="search" aria-label="Search the catalog" placeholder="Search for a board, project or feature…">
+  <select id="group" aria-label="Filter by category"><option value="">All categories</option></select>
+  <button id="mine" aria-pressed="false">My devices</button>
+  <a href="catalog.json" download>JSON ↓</a>
+ </div>
+ <p id="count" role="status"></p><div id="cards"></div>
+</main>
+<footer><span>KitMorph · v0.1.0</span><a href="https://github.com/jimbokl/kitmorph/blob/main/CONTRIBUTING.md">Contribute a test ↗</a></footer>
+<script src="lab-data.js"></script>
+<script src="keyboard.js"></script>
+<script src="workshop-core.js"></script>
+<script src="app.js"></script>
+<script src="workshop-net.js"></script>
+<script src="workshop-ui.js"></script>
+<script src="boot.js"></script>
+</body></html>

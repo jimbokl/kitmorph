@@ -1,0 +1,25 @@
+name: Board check
+description: Ask a builder for a specific observation.
+title: "[Board check] "
+body:
+  - type: input
+    id: board
+    attributes:
+      label: Exact board model and revision
+      placeholder: ESP32-S3-Touch-AMOLED-2.16
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup and experiment
+      description: Include source and target modes, firmware version if known, the key sequence and what you want to measure.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Existing evidence and missing observation
+      description: Distinguish simulations from physical results. Use the smallest reproducible packet. Exclude credentials, device IDs and raw logs.
+    validations:
+      required: true

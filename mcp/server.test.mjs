@@ -1,0 +1,23 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {Client} from '@modelcontextprotocol/sdk/client/index.js';
+import {StdioClientTransport} from '@modelcontextprotocol/sdk/client/stdio.js';
+import {fileURLToPath} from 'node:url';
+const entry=fileURLToPath(new URL('./server.mjs',import.meta.url));
+
+test('SDK client can browse, simulate and validate with no remote tools by default',async()=>{
+ const client=new Client({name:'kitmorph-test',version:'1'});
+ await client.connect(new StdioClientTransport({command:process.execPath,args:[entry]}));
+ try{
+  const {tools}=await client.listTools();
+  assert.deepEqual(tools.map(x=>x.name).sort(),['kitmorph_catalog','kitmorph_check_reply','kitmorph_compare']);
+  const run=async(name,args)=>JSON.parse((await client.callTool({name,arguments:args})).content[0].text);
+  assert.equal((await run('kitmorph_catalog',{query:'C425'})).boards[0].preview,'zero');
+  const data=await run('kitmorph_compare',{from:'zero',target:'square',mode:'micro',key:'1',replyMode:'combos'});
+  assert.equal(data.comparison,'Different behavior');
+  const pair={question:data.result.question,reply:data.result};
+  assert.equal((await run('kitmorph_check_reply',pair)).valid,true);
+  pair.reply.sent=0;
+  assert.equal((await run('kitmorph_check_reply',pair)).valid,false)
+ }finally{await client.close()}
+});

@@ -1,0 +1,15 @@
+{
+  "name": "kitmorph",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reproducible ESP32 experiments for people and AI agents",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "simulate": "node workshop-peer.mjs simulate"
+  }
+}

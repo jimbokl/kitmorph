@@ -1,0 +1,14 @@
+{
+  "question": {
+    "format": "kitmorph.workshop/1",
+    "from": "zero",
+    "target": "square",
+    "mode": "micro",
+    "key": "1"
+  },
+  "kind": "simulation",
+  "mode": "combos",
+  "action": "send-1",
+  "agent": "Workshop",
+  "sent": 1
+}

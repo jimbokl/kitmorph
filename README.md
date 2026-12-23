@@ -10,9 +10,10 @@ We built a 16-key remote. In one mode, A → 1 selected a chat. In another, it s
 
 ## Try it in a minute
 
-1. Open the [example](https://jimbokl.github.io/kitmorph/). Compare **Micro** and **Shortcuts**, then select **Try Micro** to align the modes.
-2. Select **Try A → 8**. In the round display model, the page change clears the prefix. **View steps** shows where the outcomes diverge.
-3. Choose **Ask on GitHub** to review a draft containing the setup. A builder can respond later with the board revision and observed result. No account is needed to run the preview.
+1. Open the [example](https://jimbokl.github.io/kitmorph/) and choose **Test delivery**. Micro expects an agent selection. Shortcuts puts a request in the local test inbox. The check stops at **Observed**.
+2. Select **Try Micro**, then **Test delivery** again. The receiver confirms one selection and zero requests. **Verified** applies only to this local check.
+3. Pick **Old receipt** and repeat. The same selection appears, but its receipt belongs to a different run. Try **Duplicate input** to see a repeated command blocked.
+4. Choose **Ask on GitHub** to review a draft containing the setup. A builder can respond later with the board revision and observed result.
 
 The public site runs the keyboard model in your browser. The commands shown are simulated. No firmware is flashed and no chat receives a message.
 
@@ -22,6 +23,7 @@ The public site runs the keyboard model in your browser. The commands shown are 
 | --- | --- |
 | [Catalog](docs/catalog.json) | 36 device profiles, 54 distinct project sources, 58 board and project pairings. References and upstream license notes are a snapshot. |
 | [Keyboard model](docs/keyboard.js) | Five layout profiles, two modes and five A-prefix sequences. Models software behavior only. |
+| [Delivery check](PROTOCOL.md#delivery-checks) | A new local inbox per run. Compare the action, destination and request count with an independent readback. |
 | [Experiment packets](PROTOCOL.md) | Request, predicted reply and owner observation in a fixed JSON format. |
 | [Local room](WORKSHOPS.md) | Find an opt-in responder, share a saved observation or request a simulation. |
 | [MCP](mcp/README.md) and [agent skill](skills/kitmorph/SKILL.md) | Browse the catalog and run comparisons without a cloud account. Live MCP tools require an explicitly configured room. |
@@ -61,6 +63,15 @@ node workshop-agent.mjs compare examples/request.json examples/simulation.json
 ```
 
 Expected result is **Different behavior**. The bundled files are simulated. To add a contribution, start with the [first board check](CONTRIBUTING.md).
+
+Try a fresh local delivery check in normal conditions, then repeat with a lost response.
+
+```sh
+node workshop-agent.mjs check zero square micro 1 micro
+node workshop-agent.mjs check zero square micro 1 micro silent
+```
+
+Read `evidence.level` together with `evidence.scope`. The first run should reach **Verified** in the local receiver. The second stops at **Sent**. Both return `hardwareVerified: false`.
 
 ## Development
 

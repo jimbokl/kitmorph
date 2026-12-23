@@ -2,11 +2,11 @@ import {McpServer} from '@modelcontextprotocol/sdk/server/mcp.js';
 import {StdioServerTransport} from '@modelcontextprotocol/sdk/server/stdio.js';
 import {z} from 'zod';
 import {readFileSync} from 'node:fs';
-import {model} from '../workshop-agent.mjs';
+import {model,delivery} from '../workshop-agent.mjs';
 import {client,request} from '../workshop-peer.mjs';
 
 const data=JSON.parse(readFileSync(new URL('../docs/catalog.json',import.meta.url),'utf8'));
-const server=new McpServer({name:'kitmorph',version:'0.1.0'});
+const server=new McpServer({name:'kitmorph',version:'0.2.0'});
 const local={readOnlyHint:true,openWorldHint:false};
 const board=z.enum([...model.boards]),mode=z.enum(['micro','combos']);
 const setup={from:board,target:board,mode:mode.describe('Source mode'),key:z.enum([...model.digits]),replyMode:mode};
@@ -28,14 +28,18 @@ server.registerTool('kitmorph_compare',{
  inputSchema:setup,annotations:local
 },p=>{
  const q=query(p),result=model.simulate(q,p.replyMode);
- return output({source:'simulation',expected:model.effect(q.from,q.mode,q.key),result,comparison:model.compare(result)})
+ return output({source:'simulation',expected:model.effect(q.from,q.mode,q.key),result,comparison:model.compare(result),evidence:model.evidence(result)})
 });
+server.registerTool('kitmorph_check_delivery',{
+ description:'Test a shortcut in a fresh local inbox. Verified applies only to this private software receiver. No hardware, chat or room traffic.',
+ inputSchema:{...setup,scenario:z.enum([...delivery.scenarios]).default('normal')},annotations:local
+},async(p,ctx)=>output(await delivery.run(query(p),p.replyMode,p.scenario,{signal:ctx.signal})));
 server.registerTool('kitmorph_check_reply',{
  description:'Check a JSON reply against a KitMorph request. An observation remains an unverified self-report.',
  inputSchema:{question:z.unknown(),reply:z.unknown()},annotations:local
 },({question,reply})=>{
  if(!model.validQuery(question)||!model.validReply(reply,question))return output({valid:false},true);
- return output({valid:true,source:reply.kind==='observation'?'self-report':'simulation',comparison:model.compare(reply)})
+ return output({valid:true,source:reply.kind==='observation'?'self-report':'simulation',comparison:model.compare(reply),evidence:model.evidence(reply)})
 });
 // No network tools are advertised until the operator explicitly chooses a room at startup.
 if(process.env.KITMORPH_ROOM){

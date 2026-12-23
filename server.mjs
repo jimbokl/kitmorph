@@ -12,7 +12,7 @@ mkdirSync(dir,{recursive:true,mode:0o700});
 const relay=createRelay(),room=openRoom(join(dir,'posts.json'));
 const types={html:'text/html',js:'text/javascript',css:'text/css',json:'application/json',woff2:'font/woff2',txt:'text/plain'};
 const files=new Set(['index.html','base.css','workshop.css','app.js','keyboard.js','lab-data.js',
- 'workshop-core.js','workshop-net.js','workshop-ui.js','boot.js','catalog.json','fonts/inter.woff2','fonts/Inter-license.txt']);
+ 'workshop-core.js','delivery.js','workshop-net.js','workshop-ui.js','boot.js','catalog.json','fonts/inter.woff2','fonts/Inter-license.txt']);
 const local=['http://127.0.0.1:'+port,'http://localhost:'+port];
 const origins=new Set(local);
 if(process.env.KITMORPH_ORIGIN){

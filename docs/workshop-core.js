@@ -35,6 +35,13 @@ const workshopModel=(()=>{
    typeof r.revision==='string'&&/^[a-zA-Z0-9][a-zA-Z0-9. _-]{0,23}$/.test(r.revision)&&r.revision===r.revision.trim()
  }
  const actionType=e=>e.sent?'request':{select:'selection',approve:'approval',unassigned:'nothing'}[e.action];
+ // Evidence is derived after validation. A saved packet cannot assert verification.
+ function evidence(reply){
+  if(!validReply(reply,reply?.question))throw Error('Invalid reply');
+  return reply.kind==='simulation'?
+   {level:'simulated',scope:'keyboard-model',hardwareVerified:false}:
+   {level:'observed',scope:'self-report',hardwareVerified:false}
+ }
  function compare(r){
   const q=r?.question;
   if(!validReply(r,q))throw Error('Invalid reply');
@@ -43,6 +50,6 @@ const workshopModel=(()=>{
   return ['sent','agent','action'].every(k=>r[k]===goal[k])?'Same behavior':'Different behavior'
  }
  const sample=query('zero','square','micro','1');
- return {version,digits,actionType,validQuery,validReply,query,simulate,compare,effect,kit,sample,boards:keyboardBoards,
+ return {version,digits,actionType,validQuery,validReply,sameQuery:equivalent,query,simulate,compare,evidence,effect,kit,sample,boards:keyboardBoards,
          names:Object.fromEntries(keyboardBoards.map(b=>[b,partsCatalog[b][1]]))}
 })();

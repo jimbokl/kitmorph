@@ -10,6 +10,66 @@ const workshopView=(()=>{
  const title=q=>'A → '+q.key+' · '+m.names[q.from]+' → '+m.names[q.target]+' · '+shells[q.mode];
  const caption=r=>r.kind==='simulation'?'Simulation · '+shells[r.mode]+' · '+describe(r):'Self-report · '+shells[r.mode]+' · '+r.revision+' · '+observe[r.observed];
  const save=(name,data)=>download(name+'.json',JSON.stringify(data,null,2)+'\n');
+ const levels=[...$('eLevels').children];
+ let check=null;
+ function renderEvidence(result){
+  const {level,scope,reason}=result?.evidence||m.evidence(answer);
+  const report=scope==='self-report',progress=result?.timeline||[level];
+  const names={simulated:'Simulated',sent:'Sent',observed:'Observed',verified:'Verified'};
+  const messages={
+   'awaiting-observation':'Waiting for the local receiver to respond…',
+   'awaiting-receipt':'Checking the receipt for this run…',
+   'no-response':'No response within 1.5 s. Delivery is unknown. Nothing was retried.',
+   'missing-receipt':'No receipt matched this run within 1.5 s. The state alone cannot confirm delivery.',
+   duplicate:'Two inputs reached the receiver. It ignored the duplicate.',
+   mismatch:result?.differences?.includes('agent')?
+    'Wrong destination. Expected '+result.expected.agent+', received by '+result.observed.agent+'.':
+    'The action differs from the starting layout. Check that the modes match.',
+   'no-command':'This key has no assigned action. There is no command to confirm.',
+   inconsistent:'The receipt disagrees with the recorded action.',
+   matched:'One input matched the intended action, agent and request count.'
+  };
+  $('evidence').hidden=false;
+  $('eControls').hidden=report;
+  show('eTitle',report?'Observation':'Delivery check');
+  show('eScope',report?'Reported by a builder. No receiver was connected.':'Local test inbox only. No chat or board is connected.');
+  for(const item of levels){
+   const step=item.dataset.level;
+   item.classList.toggle('reached',progress.includes(step));
+   if(step===level)item.setAttribute('aria-current','step');
+   else item.removeAttribute('aria-current')
+  }
+  const event=result?.observed;
+  const summary=event?' · '+(event.sent||event.action==='approve'?event.agent+' · ':'')+describe(event):'';
+  show('eLevel',names[level]+(report?' · Self-report':result?' · Local receiver':' · Keyboard model')+summary);
+  show('eReason',result?messages[reason]:report?'A report cannot confirm which request caused the outcome.':
+   'Run the target shortcut in a private inbox and compare its receipt with the starting layout.');
+  $('eSave').hidden=!result||!!check;
+  if(result&&!check)$('eSave').onclick=()=>save('delivery-check',result)
+ }
+ function resetCheck(){
+  check?.abort();check=null;
+  $('eRun').disabled=false;
+  $('eSave').onclick=null;$('eSave').hidden=true;
+  if(answer)renderEvidence();
+  else $('evidence').hidden=true
+ }
+ $('eScenario').onchange=resetCheck;
+ $('eRun').onclick=async()=>{
+  if(check||answer?.kind!=='simulation')return;
+  const task=check=new AbortController();
+  $('eRun').disabled=true;
+  try{
+   const result=await workshopDelivery.run(current(),answer.mode,$('eScenario').value,
+    {signal:task.signal,onProgress:renderEvidence});
+   if(check!==task)return;
+   check=null;$('eRun').disabled=false;renderEvidence(result)
+  }catch{
+   if(check!==task)return;
+   resetCheck();show('eReason','Local check unavailable. Open KitMorph on HTTPS or localhost and try again.')
+  }
+ };
+ window.addEventListener('pagehide',resetCheck);
  for(const b of m.boards)for(const id of ['wFrom','wTarget'])$(id).add(new Option(m.names[b],b));
  for(const mode of keyboardModes)for(const id of ['wMode','wReplyMode'])$(id).add(new Option(shells[mode],mode));
  for(const key of m.digits)$('wDigit').add(new Option(key,key));
@@ -34,6 +94,7 @@ const workshopView=(()=>{
   show('wScope',kind==='simulation'?'Agent · Simulation':kind==='saved'?'Saved · Self-report':'Owner · Self-report')
  }});
  function draw(){
+  $('eScenario').value='normal';resetCheck();
   peers.paint();$('bTrace').hidden=true;
   $('askIssue').href=issueLink(current(),$('wReplyMode').value);
   $('wFallback').hidden=true;
@@ -47,6 +108,7 @@ const workshopView=(()=>{
   $('wSaveR').hidden=$('wOutcome').hidden=!answer;
   if(answer){
    const sim=answer.kind==='simulation',same=m.compare(answer)==='Same behavior';
+   show('wSaveR',sim?'Simulation JSON ↓':'Report JSON ↓');
    show('wVerdict',m.compare(answer));
    $('wOutcome').classList.toggle('diff',m.compare(answer).startsWith('Different'));
    const pageNote='In Micro, round displays switch pages and clear A. Key 8 then approves a demo layout. On a single page, A → 8 has no agent assigned.';
@@ -219,5 +281,5 @@ const workshopView=(()=>{
   if(id&&!online)status('This shared link needs the room. Open a JSON file for offline use.');
   peers.enter();feed();refresh(id)
  }
- return {open,leave:peers.leave}
+ return {open,leave(){resetCheck();peers.leave()}}
 })();

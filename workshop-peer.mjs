@@ -35,13 +35,16 @@ export async function request(call,kind,question,mode,signal){
    result=await call({op:'check',token})
   }
   if(result.kind!==kind||result.id!==id)throw Error('Request changed');
+  const response={state:result.state,kind,id};
   if(result.state==='answered'){
    const r=result.reply;
-   if(!model.validReply(r,question)||r.mode!==mode||r.kind!==(kind==='simulation'?'simulation':'observation'))throw Error('Unexpected reply');
-   result.comparison=model.compare(r);
-   result.source=kind==='simulation'?'simulation':kind==='saved'?'saved self-report':'owner self-report'
-  }
-  done=true;return result
+   if(!id||!model.validReply(r,question)||r.mode!==mode||r.kind!==(kind==='simulation'?'simulation':'observation'))throw Error('Unexpected reply');
+   response.reply=r;
+   response.comparison=model.compare(r);
+   response.evidence=model.evidence(r);
+   response.source=kind==='simulation'?'simulation':kind==='saved'?'saved self-report':'owner self-report'
+  }else if(!['busy','unavailable','expired','cancelled','disconnected','declined'].includes(result.state))throw Error('Unexpected room status');
+  done=true;return response
  }finally{if(!done)await call({op:'cancel',token}).catch(()=>{})}
 }
 // Provider sessions run until interrupted. A declined or abandoned job is never sent on to another peer.

@@ -1,1 +1,1 @@
-{"name":"kitmorph-browser-tests","version":"0.1.0","private":true,"type":"module","dependencies":{"playwright-core":"1.66.1"}}
+{"name":"kitmorph-browser-tests","version":"0.2.0","private":true,"type":"module","dependencies":{"playwright-core":"1.66.1"}}

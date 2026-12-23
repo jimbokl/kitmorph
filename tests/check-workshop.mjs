@@ -43,7 +43,27 @@ export async function workshopTest(browser,base){
   assert.equal((await room()).items.length,0);
   await a.goto(base+'/#community');await has(a,'#wVerdict','Different behavior');await a.waitForSelector('#wPost');
   assert.equal(await a.locator('#wGot').innerText(),'Start the next sprint · 1 request');
+  await has(a,'#eLevel','Simulated');
+  await a.click('#eRun');await has(a,'#eLevel','Observed · Local receiver');await has(a,'#eReason','differs');
+  assert.equal(await a.locator('#eLevels .reached').count(),3);
   await a.click('#wRepair');await has(a,'#wVerdict','Same behavior');
+  await has(a,'#eLevel','Simulated');assert(await a.isHidden('#eSave'));
+  await a.click('#eRun');await has(a,'#eLevel','Verified · Local receiver');await has(a,'#eLevel','0 requests');
+  const check=await download(a,'#eSave');
+  assert.equal(check.evidence.hardwareVerified,false);assert.equal(check.evidence.level,'verified');
+  assert.equal((await room()).items.length,0);
+  assert.equal((await download(a,'#wSaveR')).kind,'simulation');
+  await a.click('#wTry');
+  await load(a,check);await has(a,'#wStatus','Cannot use');await has(a,'#eLevel','Simulated');
+  await a.selectOption('#eScenario','silent');await a.click('#eRun');await has(a,'#eLevel','Sent');
+  await a.selectOption('#eScenario','stale');await a.click('#eRun');await has(a,'#eLevel','Observed');
+  await has(a,'#eReason','No receipt matched');assert.equal(await a.locator('#eLevels [aria-current]').textContent(),'Observed');
+  await a.selectOption('#eScenario','duplicate');await a.click('#eRun');await has(a,'#eReason','duplicate');
+  await a.selectOption('#eScenario','wrong-slot');await a.click('#eRun');await has(a,'#eLevel','Search selected');
+  await a.selectOption('#eScenario','silent');await a.click('#eRun');await has(a,'#eLevel','Sent');
+  await a.selectOption('#wDigit','4');assert(await a.isHidden('#evidence'));
+  await a.selectOption('#wDigit','1');await a.click('#wTry');await has(a,'#eLevel','Simulated');
+  assert.equal(await a.inputValue('#eScenario'),'normal');
   const q=await download(a,'#wSaveQ');
   assert.deepEqual(q,cli(['ask','zero','square','micro','1']));
   const r=cli(['reply'],q);
@@ -58,6 +78,8 @@ export async function workshopTest(browser,base){
   assert.equal((await post({remove:parent,token:'incorrect'})).status,403);
   assert.equal((await post({parent,reply:{...r,action:'approve'}})).status,422);
   assert.equal((await post({parent,reply:{...r,kind:'verified'}})).status,422);
+  assert.equal((await post({parent,reply:check})).status,422);
+  assert.equal((await post({parent,reply:{...r,evidence:check.evidence}})).status,422);
   assert.equal((await post({parent,reply:{...r,question:{...q,key:'2'}}})).status,422);
   const inbox=cli(['inbox','square'],await room());assert.deepEqual(inbox,[{id:parent,question:q,observations:0,simulations:0}]);
   assert.deepEqual(cli(['inbox','zero'],await room()),[]);
@@ -69,6 +91,8 @@ export async function workshopTest(browser,base){
   await has(b,'#wRows','1 simulation');
   await b.click('#wManual');await b.fill('#wRev','r1.1');await b.selectOption('#wSeen','request');
   await b.click('#wReport button');await has(b,'#wVerdict','Different action type');
+  await has(b,'#eLevel','Observed · Self-report');assert(await b.isHidden('#eRun'));
+  assert.equal(await b.locator('#eLevels .reached').count(),1);
   assert(!await b.isVisible('#wInspect'));
   await b.click('#wPost');await submit(b);await has(b,'#wRows','1 hardware report');
   const snapshot=await room();
@@ -93,10 +117,12 @@ export async function workshopTest(browser,base){
   assert(!await a.isVisible('#wPost'));await load(a,q);await has(a,'#wTitle','Imported request');
   await load(a,report);await has(a,'#wGot','r1.1');
   await a.click('#wTry');await has(a,'#wVerdict','Same behavior');
+  await a.click('#eRun');await has(a,'#eLevel','Verified · Local receiver');
   await a.click('.wAside summary');await has(a,'#wEvidence','evidence square');
   for(const width of [320,360,375,390,430,700,701,820,881,960,1100,1440]){
    await a.setViewportSize({width,height:800});
    assert(await a.evaluate(()=>document.body.scrollWidth<=innerWidth&&
+    [...document.querySelectorAll('#eLevels li')].every(e=>e.scrollWidth<=e.clientWidth+1)&&
     [...document.querySelectorAll('.wAside pre')].every(e=>e.scrollWidth<=e.clientWidth+1)),'overflow '+width)
   }
   await a.selectOption('#wTarget','circle');await a.selectOption('#wDigit','8');await a.selectOption('#wReplyMode','micro');

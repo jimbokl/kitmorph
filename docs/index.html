@@ -60,6 +60,33 @@
    <div><strong id="wVerdict"></strong><p id="wExplain"></p></div>
    <div class="wActions"><button id="wRepair">Match mode</button><a id="wInspect">View steps ↓</a></div>
   </div>
+  <section id="evidence" aria-labelledby="eTitle" hidden>
+   <div class="eTop">
+    <div><h3 id="eTitle">Delivery check</h3><p id="eScope"></p></div>
+    <div id="eControls" class="wActions">
+     <label>Scenario
+      <select id="eScenario">
+       <option value="normal">Normal delivery</option>
+       <option value="silent">No response</option>
+       <option value="stale">Old receipt</option>
+       <option value="wrong-slot">Wrong agent</option>
+       <option value="duplicate">Duplicate input</option>
+      </select>
+     </label>
+     <button id="eRun" class="dark">Test delivery →</button>
+    </div>
+   </div>
+   <ol id="eLevels" aria-label="Evidence levels">
+    <li data-level="simulated">Simulated</li>
+    <li data-level="sent">Sent</li>
+    <li data-level="observed">Observed</li>
+    <li data-level="verified">Verified</li>
+   </ol>
+   <div class="eBottom">
+    <div role="status" aria-atomic="true"><strong id="eLevel"></strong><p id="eReason"></p></div>
+    <button id="eSave" class="link" hidden>Check JSON ↓</button>
+   </div>
+  </section>
   <section id="wnPanel" hidden aria-labelledby="wnName">
    <div class="wLine">
     <div><strong id="wnName">Live agents</strong><p id="wnCount"></p></div>
@@ -159,10 +186,11 @@
  </div>
  <p id="count" role="status"></p><div id="cards"></div>
 </main>
-<footer><span>KitMorph · v0.1.0</span><a href="https://github.com/jimbokl/kitmorph/blob/main/CONTRIBUTING.md">Contribute a test ↗</a></footer>
+<footer><span>KitMorph · v0.2.0</span><a href="https://github.com/jimbokl/kitmorph/blob/main/CONTRIBUTING.md">Contribute a test ↗</a></footer>
 <script src="lab-data.js"></script>
 <script src="keyboard.js"></script>
 <script src="workshop-core.js"></script>
+<script src="delivery.js"></script>
 <script src="app.js"></script>
 <script src="workshop-net.js"></script>
 <script src="workshop-ui.js"></script>

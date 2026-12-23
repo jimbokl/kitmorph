@@ -21,6 +21,12 @@ node workshop-agent.mjs compare request.json reply.json
 
 Save stdout from the first two steps to fresh request.json and reply.json files to chain them. Only A followed by 1, 2, 4, 6 or 8 is modeled. Profile IDs are zero, square, circle, knob and lcd. Mode IDs are micro and combos. The source mode is inside the question. Check that the reply mode is the one requested.
 
+## Check delivery locally
+
+Use kitmorph_check_delivery or `node workshop-agent.mjs check zero square micro 1 micro`. An optional final argument selects normal, silent, stale, wrong-slot or duplicate. This runs a new private software inbox. It works offline and never triggers host actions.
+
+Report the level with its scope, reason and request count. Simulated predicts behavior. Sent means a test input was dispatched. Observed can be a self-report or receiver state. Verified applies only to the current local receiver. Never claim a real board executed a command from a local check. A saved check JSON is a diagnostic record only. Reproduce the setup to obtain a new result.
+
 ## Find a real observation
 
 Use kitmorph_available or `node workshop-peer.mjs list` for an explicitly configured room. Use kitmorph_request or `node workshop-peer.mjs request zero square micro 1 combos owner` only if authorized to send these settings to a participant. Choose saved when the user wants an existing report. Use simulation only for an explicitly simulated comparison. Never answer a request for hardware evidence with simulated output.
